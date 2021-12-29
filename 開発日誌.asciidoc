@@ -1,3 +1,7 @@
+211229
+----
+detailComponent作成中
+
 211219
 ----
 ドキュメントをgithubに集約。discordサーバ作成しwikiに記載。
