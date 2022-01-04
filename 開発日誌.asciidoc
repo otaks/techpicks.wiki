@@ -1,3 +1,9 @@
+220104
+----
+detailComponentは作成完了していた。
+DB設計に着手し、一通りerdplusで設計完了。
+次回はmysqlのdockerを作成し、erdplus出力の定義を元にup,downを作成予定
+----
 211231
 ----
 detailComponent作成中。
