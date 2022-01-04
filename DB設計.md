@@ -1,3 +1,4 @@
+```
 Post
 	post_id
 	記事タイトル
@@ -19,3 +20,4 @@ Comment
 User
 	user_id
 	icon_path
+```
